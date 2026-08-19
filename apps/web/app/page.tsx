@@ -12,7 +12,7 @@ import { TaskList } from '../components/tasks/TaskList';
 import { TaskBoard } from '../components/tasks/TaskBoard';
 import { TaskModal } from '../components/tasks/TaskModal';
 import { ConfirmDialog } from '../components/ui/ConfirmDialog';
-import { Part2Modal } from '../components/tasks/Part2Modal';
+
 import { LoadingSkeleton } from '../components/feedback/LoadingSkeleton';
 import { ITask, TaskStatus, TaskPriority } from '@ablespace/shared';
 
@@ -223,11 +223,7 @@ export default function DashboardPage() {
           isLoading={isDeleting}
         />
 
-        {/* Part 2 Product Analysis Dialog */}
-        <Part2Modal
-          isOpen={isPart2Open}
-          onClose={() => setIsPart2Open(false)}
-        />
+      
       </main>
     </div>
   );
