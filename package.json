@@ -1,0 +1,30 @@
+{
+  "name": "ablespace-task-manager-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AbleSpace Full-Stack Task Management System (Technical Assessment)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/api & npm run dev --workspace=apps/web",
+    "dev:api": "npm run dev --workspace=apps/api",
+    "dev:web": "npm run dev --workspace=apps/web",
+    "build": "npm run build --workspace=packages/shared && npm run build --workspace=apps/api && npm run build --workspace=apps/web",
+    "test": "npm run test --workspace=apps/api",
+    "seed": "npm run seed --workspace=apps/api",
+    "lint": "npm run lint --workspace=apps/web && npm run lint --workspace=apps/api"
+  },
+  "keywords": [
+    "ablespace",
+    "task-manager",
+    "nextjs",
+    "nestjs",
+    "postgresql",
+    "typescript",
+    "tailwind"
+  ],
+  "author": "AbleSpace Assessment Candidate",
+  "license": "MIT"
+}
