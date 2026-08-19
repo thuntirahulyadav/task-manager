@@ -44,25 +44,11 @@ export default function LoginPage() {
             AbleSpace Task Manager
           </h1>
           <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1.5 leading-relaxed">
-            Full-Stack Technical Assessment Implementation
+            
           </p>
         </div>
 
-        {/* Feature Highlights */}
-        <div className="space-y-3 mb-8 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-300">
-          <div className="flex items-center gap-2.5">
-            <CheckCircle2 className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-            <span>Next.js App Router + Tailwind CSS Frontend</span>
-          </div>
-          <div className="flex items-center gap-2.5">
-            <CheckCircle2 className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-            <span>NestJS + PostgreSQL TypeORM Backend REST API</span>
-          </div>
-          <div className="flex items-center gap-2.5">
-            <CheckCircle2 className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-            <span>Interactive List & Kanban Views + Theme Persistence</span>
-          </div>
-        </div>
+       
 
         {/* Guest Login CTA */}
         <div className="space-y-3">
@@ -84,7 +70,7 @@ export default function LoginPage() {
 
       {/* Footer Info */}
       <footer className="mt-8 text-center text-xs text-slate-400 dark:text-slate-600">
-        AbleSpace Technical Assessment • Built with Next.js, NestJS & PostgreSQL
+        AbleSpace Task Manager• Built with Next.js, NestJS & PostgreSQL
       </footer>
     </div>
   );
